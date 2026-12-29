@@ -7,6 +7,10 @@ die Versionierung folgt [SemVer 2.0.0](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Sonstiges
+
+- `website.yml`, `docker-image.yml`: Node wird mit `actions/setup-node` 7.2.0 eingerichtet.
+
 ## [1.5.2] - 2026-11-17
 
 ### Sonstiges
